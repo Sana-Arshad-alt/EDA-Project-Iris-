@@ -1,37 +1,37 @@
-📊 Exploratory Data Analysis (EDA) – IRIS Dataset
-This project contains basic Exploratory Data Analysis (EDA) performed on the Iris dataset using Python.
+📊 EDA Project – Iris Dataset
+This project is part of my Machine Learning practice tasks, focusing on Exploratory Data Analysis (EDA) using the Iris dataset.
 
-✅ Project Objectives:
-Perform basic statistical analysis of the dataset.
+✅ Objectives
+Perform basic statistical analysis
+Explore and understand the dataset structure
+Visualize data distributions, correlations, and key patterns
 
-Visualize data distributions and key patterns using charts and graphs.
+📝 Dataset Used
+Iris Dataset
+One of the most famous datasets used in pattern recognition and classification tasks.
 
-Explore correlations and insights.
+📌 Key Tasks Done
+Handled and understood dataset using pandas and NumPy
+Performed statistical summary (mean, median, std, etc.)
+Created visualizations like:
 
-📁 Files Included:
-Exploratory Data Analysis (EDA)P1.ipynb – Jupyter notebook with EDA code and visualizations.
-
-📌 Libraries Used:
-pandas
-
-numpy
-
-matplotlib
-
-seaborn
-
-📷 Visualizations:
 Histograms
-
-Boxplots
-
-Scatter plots
-
+Box plots
+Pairplots
 Correlation heatmap
+Observed patterns between different flower species
 
-💡 Dataset:
-Dataset: Iris Dataset
-Source: UCI Machine Learning Repository
+🛠️ Tools & Libraries Used
+Python
+Jupyter Notebook
+Pandas
+NumPy
+Matplotlib
+Seaborn
 
-🔍 Summary:
-This analysis explores the structure and statistical properties of the Iris dataset and presents patterns and relationships through visualizations.
+📂 File Included
+Exploratory Data Analysis (EDA)P1.ipynb – Main Jupyter Notebook
+
+👩‍💻 Author
+Sana Arshad
+GitHub: Sana-Arshad-alt
